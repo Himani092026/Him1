@@ -1,0 +1,21 @@
+7-Zip
+Adobe Acrobat DC (Adobe Reader)
+
+Git
+GitHub Desktop
+
+Microsoft Office 2016
+Microsoft Visual Studio
+Microsoft VS Code
+
+Msys2
+
+Notepad++
+VideoLAN (VLC)
+Vim
+
+
+Copilot
+Graphics Card Drive
+HP Printer Driver
+Whatsapp
